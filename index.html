@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Md. Mushfiqur Rahman Mahim – Portfolio</title>
+<meta name="description" content="Portfolio of Md. Mushfiqur Rahman Mahim, Head of Media and PR at BU RADiO, University of Barishal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232F4FD8'/%3E%3Ctext x='32' y='46' font-size='38' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
 <style>
 :root{--bg:#F1F3F6;--surface:#FFFFFF;--ink:#14213D;--muted:#55627A;--line:#D5DBE5;--accent:#2F4FD8;--acted:#B86E00;--acted-bg:#FCEBCB;--dir-bg:#DCE4FF;
@@ -66,6 +68,13 @@ ul.vids{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .caps{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 28px;padding:0}.caps li{font:600 .9rem "Bricolage Grotesque",system-ui,sans-serif;padding:6px 14px;border-radius:99px;background:var(--dir-bg);color:var(--accent)}
 footer{padding:36px 0 56px;color:var(--muted);font-size:.95rem}
 @media (max-width:760px){section.ev{grid-template-columns:1fr}header{padding-top:44px}}
+.mail{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;background:var(--accent);color:var(--bg);border-radius:99px;text-decoration:none;font:700 1.05rem "Bricolage Grotesque",system-ui,sans-serif;word-break:break-all}
+.mail:hover{opacity:.9}
+.mail:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.mail svg{flex:none;width:20px;height:20px;fill:currentColor}
+header .mail{margin-top:26px}
+.contact{padding:48px 0;border-bottom:1px solid var(--line)}
+.contact p{margin:0 0 20px;color:var(--muted);max-width:60ch}
 </style>
 </head>
 <body>
@@ -79,6 +88,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:.95rem}
 <li><b>14</b><span>videos</span></li>
 <li><b>Direction and performance</b><span>my two roles across the work</span></li>
 </ul>
+<a class="mail" href="#contact">Get in touch</a>
 </header>
 <section class="hl" aria-labelledby="hl-h">
 <h2 id="hl-h">Highlights from my CV</h2>
@@ -113,6 +123,11 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:.95rem}
 </section>
 <h2 class="sec">Video productions</h2>
 <main id="events"></main>
+<section class="contact" id="contact" aria-labelledby="ct-h">
+<h2 id="ct-h">Contact</h2>
+<p>To work together or ask about any of this work, send me an email.</p>
+<a class="mail" href="mailto:mr.mahimkhan51@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4.2l-8 5-8-5V6l8 5 8-5v2.2z"/></svg>mr.mahimkhan51@gmail.com</a>
+</section>
 <footer>Every video opens on Facebook in a new tab.</footer>
 </div>
 <script>
